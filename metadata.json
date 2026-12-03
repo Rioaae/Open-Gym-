@@ -1,0 +1,6 @@
+{
+  "name": "OpenGym — Módulo de Entrenamiento",
+  "description": "Módulo de gestión de entrenamientos, rutinas, registro de series en tiempo real y progreso físico diseñado con el sistema visual Apple Liquid Glass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
